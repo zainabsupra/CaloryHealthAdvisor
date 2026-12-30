@@ -14,6 +14,6 @@
 - Create `.env` from `.env.example` (never commit `.env`).
 - Required env vars (values omitted): Supabase project URL/keys, OpenAI API key, and any food/LLM keys used by `services/`.
 - Activate `.venv` and install dependencies before running the Flask app locally:
-  ```powershell
-  .\.venv\Scripts\Activate.ps1
-  pip install -r requirements.txt
+```powershell
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
